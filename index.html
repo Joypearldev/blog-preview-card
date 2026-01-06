@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Blog preview card</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body
+    class="flex flex-col justify-center items-center bg-[var(--Yellow)] h-screen"
+  >
+    <div
+      class="bg-[var(--White)] w-[400px] h-[600px] rounded-[30px] font-[font-family: Figtree, sans-serif;] border-black-500 border-[3px] shadow-[20px_10px_0.2px_rgba(1,0,1,1)]"
+    >
+      <div>
+        <img
+          class="w-[400px] p-4 rounded-[30px]"
+          src="./assets/images/illustration-article.svg"
+          alt=""
+        />
+      </div>
+      <div class="p-4">
+        <p
+          class="bg-[var(--Yellow)] w-[100px] h-[35px] font-bold text-center p-[5px] text-[15px] mb-[10px]"
+        >
+          Learning
+        </p>
+
+        <p class="font-medium text-[16px]">Published 21 Dec 2023</p>
+
+        <p class="text-[25px] font-bold py-4">HTML & CSS foundations</p>
+
+        <p class="text-[17px] font-medium opacity-[0.6]">
+          These languages are the backbone of every website, defining structure,
+          content, and presentation.
+        </p>
+        <div class="flex flex-row items-center gap-[20px] p-4">
+          <img
+            class="w-[50px]"
+            src="./assets/images/image-avatar.webp"
+            alt=""
+          />
+          <p class="text-[18px] font-bold font-[Figtree]">Greg Hooper</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 
+  Learning
+
+  Published 21 Dec 2023
+
+  HTML & CSS foundations
+
+  These languages are the backbone of every website, defining structure, content, and presentation.
+
+  Greg Hooper -->
+
+    <div class="attribution m-5">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+        >Frontend Mentor</a
+      >. Coded by <a href="#">Joy Uwhokori</a>.
+    </div>
+  </body>
+</html>
